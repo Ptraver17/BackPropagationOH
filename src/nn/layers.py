@@ -1,5 +1,5 @@
 import numpy as np
-from .activations import sigmoid
+from src.nn.activations import sigmoid
 
 class DenseLayer:
     def __init__(self, in_dim, out_dim, activation='sigmoid'):
